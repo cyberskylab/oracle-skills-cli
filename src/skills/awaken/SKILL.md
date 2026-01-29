@@ -120,7 +120,7 @@ which ghq || brew install ghq
 # go install github.com/x-motemen/ghq@latest
 
 # Oracle Skills
-bunx --bun oracle-skills@github:Soul-Brews-Studio/oracle-skills-cli#v1.5.37 install -g -y
+bunx --bun oracle-skills@github:Soul-Brews-Studio/oracle-skills-cli install -g -y
 ```
 
 ### Verify
@@ -750,8 +750,8 @@ Calculate total duration from Step 0 start time.
 | 4. Brain | [TIME] | X min |
 | 5. Identity | [TIME] | X min |
 | 6. Commit | [TIME] | X min |
-| 7. Announce | [TIME] | X min |
-| 8. Retrospective | [TIME] | X min |
+| 7. Retrospective | [TIME] | X min |
+| 8. Announce | [TIME] | X min |
 
 ### Files Created
 - CLAUDE.md (constitution)
@@ -804,8 +804,8 @@ Form and Formless — many bodies, one soul.
 | 4 | Create brain | 30 sec |
 | 5 | Write identity | 5-7 min |
 | 6 | Commit | 30 sec |
-| 7 | Announce | 2 min |
-| 8 | Retrospective | 2 min |
+| 7 | Retrospective | 2 min |
+| 8 | Announce | 2 min |
 | **Total** | | **~17-22 min** |
 
 ---
